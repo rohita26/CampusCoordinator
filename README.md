@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# Campus Coordinator AI
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered web platform for managing campus events, resources, and student coordination at colleges and universities.
 
-## Available Scripts
+## Description
 
-In the project directory, you can run:
+**Campus Coordinator AI** helps campus administrators, faculty, and student organizers streamline day-to-day operations. The platform uses artificial intelligence to assist with event scheduling, resource booking, notifications, and communication — reducing manual work and keeping everyone on the same page.
 
-### `npm start`
+### Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Event Management** — Plan and schedule campus events with AI-assisted conflict detection
+- **Student Coordination** — Centralize communication between students, faculty, and organizations
+- **Smart Notifications** — Timely reminders for deadlines, events, and announcements
+- **Resource Booking** — Reserve classrooms, labs, and venues with availability tracking
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+- React 18
+- Create React App
+- Deployed on [Netlify](https://www.netlify.com/)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting Started
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- [Node.js](https://nodejs.org/) (v18 or later)
+- npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Local Development
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+# Install dependencies
+npm install
 
-### `npm run eject`
+# Start the development server
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Production Build
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm run build
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The optimized production build is output to the `build/` folder.
 
-## Learn More
+## Deploy to Netlify
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+This project is pre-configured for Netlify deployment.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Option 1: Deploy via Netlify UI (recommended)
 
-### Code Splitting
+1. Push this project to a GitHub, GitLab, or Bitbucket repository.
+2. Log in to [Netlify](https://app.netlify.com/) and click **Add new site → Import an existing project**.
+3. Connect your repository.
+4. Netlify will auto-detect the settings from `netlify.toml`:
+   - **Build command:** `npm run build`
+   - **Publish directory:** `build`
+5. Click **Deploy site**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Option 2: Deploy via Netlify CLI
 
-### Analyzing the Bundle Size
+```bash
+# Install the Netlify CLI globally
+npm install -g netlify-cli
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# Build the project
+npm run build
 
-### Making a Progressive Web App
+# Deploy (first time — follow prompts to link your site)
+netlify deploy --prod
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Configuration Files
 
-### Advanced Configuration
+| File | Purpose |
+|------|---------|
+| `netlify.toml` | Build settings, Node version, and SPA redirect rules |
+| `public/_redirects` | Ensures client-side routing works for single-page apps |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project Structure
 
-### Deployment
+```
+CampusCoordinator-main/
+├── public/           # Static assets and HTML template
+├── src/
+│   ├── App.js      # Main application component
+│   ├── App.css     # Application styles
+│   └── index.js    # Entry point
+├── netlify.toml    # Netlify deployment configuration
+└── package.json    # Dependencies and scripts
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## License
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is for educational and campus coordination purposes.
